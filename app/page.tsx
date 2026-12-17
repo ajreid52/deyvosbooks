@@ -69,10 +69,10 @@ export default function Home() {
 
       <section className="author section" id="author">
         <div className="author-portrait">
-          <img className="author-photo" src="/modelshotaj.jpeg" alt="Portrait of author AJ Reid" width="960" height="637" />
+          <img className="author-photo" src="/modelshotaj.jpeg" alt="Portrait of author AJ Griever" width="960" height="637" />
           <img className="author-seal" src="/DeyvosLogo.png" alt="Books of Deyvos" width="1083" height="1058" />
         </div>
-        <div className="author-copy reveal"><p className="eyebrow">About the author</p><h2>AJ Reid</h2><p className="lead">AJ Reid writes dark fantasy about strange magic and complicated people who have no business being heroes.</p><p>Based in North Carolina with her husband, cat, and dog, AJ is a lifelong fantasy reader, hobbyist musician, decent costume and prop maker, and occasional LARPer. <em>Shadow of the Beast</em> is the first Deyvos novel, published in two volumes.</p></div>
+        <div className="author-copy reveal"><p className="eyebrow">About the author</p><h2>AJ Griever</h2><p className="lead">AJ Griever writes dark fantasy about strange magic and complicated people who have no business being heroes.</p><p>Based in North Carolina with her husband, cat, and dog, AJ is a lifelong fantasy reader, hobbyist musician, decent costume and prop maker, and occasional LARPer. <em>Shadow of the Beast</em> is the first Deyvos novel, published in two volumes.</p></div>
       </section>
 
       <section className="letters section" id="letters">
@@ -88,10 +88,10 @@ export default function Home() {
 
       <section className="news section" id="news">
         <div className="news-heading"><p className="eyebrow">From the road</p><h2>Latest news<br />& appearances</h2></div>
-        <div className="news-list"><article><time>In editing</time><h3>Shadow of the Beast: Volume One</h3><p>The manuscript is being edited. Preorder news and the next look at Maret’s story will appear here first.</p></article><article><time>Events</time><h3>Meet AJ Reid</h3><p>Readings, convention attendances, and signings will be announced as dates are confirmed.</p></article></div>
+        <div className="news-list"><article><time>In editing</time><h3>Shadow of the Beast: Volume One</h3><p>The manuscript is being edited. Preorder news and the next look at Maret’s story will appear here first.</p></article><article><time>Events</time><h3>Meet AJ Griever</h3><p>Readings, convention attendances, and signings will be announced as dates are confirmed.</p></article></div>
       </section>
 
-      <footer><a className="wordmark" href="#top" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></a><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/newsletters">Newsletters</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Reid</span></div></footer>
+      <footer><a className="wordmark" href="#top" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></a><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/newsletters">Newsletters</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Griever</span></div></footer>
     </main>
   );
 }

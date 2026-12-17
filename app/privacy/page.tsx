@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Privacy | AJ Reid",
+  title: "Privacy | AJ Griever",
   description: "How Books of Deyvos handles information submitted through newsletter forms, email, and embedded services.",
 };
 
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
         <section>
           <h2>Information you choose to share</h2>
           <p>If you join Deyvos Letters or use the unsubscribe form, the information you enter is submitted through Google Forms. This may include your name, email address, and any other information requested on the form.</p>
-          <p>If you contact AJ Reid by email, the email address, message, and other information you include will be received through Gmail.</p>
+          <p>If you contact AJ Griever by email, the email address, message, and other information you include will be received through Gmail.</p>
         </section>
 
         <section>
@@ -50,12 +50,12 @@ export default function PrivacyPage() {
         <section>
           <h2>Retention and your choices</h2>
           <p>Mailing-list information is retained until you unsubscribe or ask for it to be removed. Correspondence may be kept for as long as reasonably useful for responding, recordkeeping, safety, or legal obligations.</p>
-          <p>You may use the <a href="https://forms.gle/aRR929dYS9jQJazy7" target="_blank" rel="noreferrer">unsubscribe form</a> or email <a href="mailto:deyvosbooks@gmail.com">deyvosbooks@gmail.com</a> to ask about, correct, or remove information you submitted directly to AJ Reid.</p>
+          <p>You may use the <a href="https://forms.gle/aRR929dYS9jQJazy7" target="_blank" rel="noreferrer">unsubscribe form</a> or email <a href="mailto:deyvosbooks@gmail.com">deyvosbooks@gmail.com</a> to ask about, correct, or remove information you submitted directly to AJ Griever.</p>
         </section>
 
         <section>
           <h2>Children&apos;s privacy</h2>
-          <p>This site is not directed to children under 13, and AJ Reid does not knowingly collect personal information from children under 13. If you believe a child has submitted personal information, please get in touch so it can be removed.</p>
+          <p>This site is not directed to children under 13, and AJ Griever does not knowingly collect personal information from children under 13. If you believe a child has submitted personal information, please get in touch so it can be removed.</p>
         </section>
 
         <section>
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
         </section>
       </article>
 
-      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/newsletters">Newsletters</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Reid</span></div></footer>
+      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/newsletters">Newsletters</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Griever</span></div></footer>
     </main>
   );
 }

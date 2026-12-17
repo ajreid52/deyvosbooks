@@ -28,8 +28,10 @@ test("server-renders the Deyvos homepage", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>AJ Reid \| Shadow of the Beast<\/title>/i);
+  assert.match(html, /<title>AJ Griever \| Shadow of the Beast<\/title>/i);
   assert.match(html, />Shadow of<br\/>the Beast</i);
+  assert.match(html, /<h2>AJ Griever<\/h2>/);
+  assert.match(html, /AJ Griever writes dark fantasy/);
   assert.match(html, /href="\/books">Books<\/a>/i);
   assert.match(html, /Join Deyvos Letters/i);
   assert.doesNotMatch(html, /Building your site|codex-preview/i);
@@ -40,7 +42,7 @@ test("server-renders the Books catalog", async () => {
   assert.equal(response.status, 200);
 
   const html = await response.text();
-  assert.match(html, /<title>Books of Deyvos \| AJ Reid<\/title>/i);
+  assert.match(html, /<title>Books of Deyvos \| AJ Griever<\/title>/i);
   assert.match(html, /Books of<br\/>Deyvos/i);
   assert.match(html, /Shadow of the Beast/i);
   assert.match(html, /Volume One/i);
@@ -59,7 +61,7 @@ for (const [slug, volume, image] of [
     const response = await render(`/books/${slug}`);
     assert.equal(response.status, 200);
     const html = await response.text();
-    assert.match(html, new RegExp(`<title>Shadow of the Beast: ${volume} \\| AJ Reid</title>`, "i"));
+    assert.match(html, new RegExp(`<title>Shadow of the Beast: ${volume} \\| AJ Griever</title>`, "i"));
     assert.match(html, new RegExp(`>${volume}<`, "i"));
     assert.match(html, /Inside[\s\S]*?(Birthright|Inheritance)/i);
     assert.match(html, /Reading order/i);
@@ -70,17 +72,17 @@ for (const [slug, volume, image] of [
 for (const [oldPath, destination, expectedContent] of [
   ["/author-2/", "/#author", /id="author"/],
   ["/events/", "/#news", /id="news"/],
-  ["/freebies/", "/stories", /<title>Free Stories \| AJ Reid<\/title>/],
-  ["/category/freebies/", "/stories", /<title>Free Stories \| AJ Reid<\/title>/],
+  ["/freebies/", "/stories", /<title>Free Stories \| AJ Griever<\/title>/],
+  ["/category/freebies/", "/stories", /<title>Free Stories \| AJ Griever<\/title>/],
   [
     "/2023/10/02/the-eternal-goodbye/",
     "/stories/the-eternal-goodbye",
-    /<title>The Eternal Goodbye \| AJ Reid<\/title>/,
+    /<title>The Eternal Goodbye \| AJ Griever<\/title>[\s\S]*?<span>By AJ Griever<\/span>/,
   ],
   [
     "/2023/10/11/the-wish-that-killed-us/",
     "/stories/the-wish-that-killed-us",
-    /<title>The Wish that Killed Us \| AJ Reid<\/title>/,
+    /<title>The Wish that Killed Us \| AJ Griever<\/title>[\s\S]*?<span>By AJ Griever<\/span>/,
   ],
 ]) {
   test(`redirects ${oldPath} to ${destination}`, async () => {

@@ -4,8 +4,8 @@ import Link from "next/link";
 import { volumes } from "./volumes";
 
 export const metadata: Metadata = {
-  title: "Books of Deyvos | AJ Reid",
-  description: "Explore Shadow of the Beast, the first Deyvos novel by AJ Reid, published in two volumes.",
+  title: "Books of Deyvos | AJ Griever",
+  description: "Explore Shadow of the Beast, the first Deyvos novel by AJ Griever, published in two volumes.",
 };
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
@@ -54,7 +54,7 @@ export default function BooksPage() {
         <p className="catalog-note">Begin with <em>Birthright</em>, then continue into <em>Inheritance</em>. Future Deyvos novels will join the shelf here.</p>
       </section>
 
-      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/newsletters">Newsletters</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Reid</span></div></footer>
+      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/newsletters">Newsletters</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Griever</span></div></footer>
     </main>
   );
 }

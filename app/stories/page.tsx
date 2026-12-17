@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Free Stories | AJ Reid",
-  description: "Free dark fantasy and horror short fiction by AJ Reid, from Deyvos and other strange worlds.",
-  openGraph: { title: "Free Stories | AJ Reid", description: "Dark fantasy and horror from Deyvos and other strange worlds.", url: "/stories", images: [{ url: "/og.png", width: 1734, height: 907, alt: "Dark fantasy fiction by AJ Reid" }] },
-  twitter: { card: "summary_large_image", title: "Free Stories | AJ Reid", description: "Dark fantasy and horror from Deyvos and other strange worlds.", images: ["/og.png"] },
+  title: "Free Stories | AJ Griever",
+  description: "Free dark fantasy and horror short fiction by AJ Griever, from Deyvos and other strange worlds.",
+  openGraph: { title: "Free Stories | AJ Griever", description: "Dark fantasy and horror from Deyvos and other strange worlds.", url: "/stories", images: [{ url: "/og.png", width: 1734, height: 907, alt: "Dark fantasy fiction by AJ Griever" }] },
+  twitter: { card: "summary_large_image", title: "Free Stories | AJ Griever", description: "Dark fantasy and horror from Deyvos and other strange worlds.", images: ["/og.png"] },
 };
 
 export default function StoriesPage() {
@@ -43,7 +43,7 @@ export default function StoriesPage() {
 
       <section className="stories-note"><img src="/DeyvosSkullVector fade.png" alt="" aria-hidden="true" width="417" height="417" /><div><p className="eyebrow">What belongs here</p><p>Character moments. Folklore. In-world documents. Strange encounters. Stories from Deyvos, Five Pillars, and whatever other dark corner opens next.</p><Link className="text-link" href="/newsletters">Hear when a story arrives <span aria-hidden="true">↗</span></Link></div></section>
 
-      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/newsletters">Newsletters</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Reid</span></div></footer>
+      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/newsletters">Newsletters</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Griever</span></div></footer>
     </main>
   );
 }

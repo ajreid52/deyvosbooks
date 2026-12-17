@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Letters from Deyvos | AJ Reid",
-  description: "Future newsletters from AJ Reid about Shadow of the Beast, the world of Deyvos, and appearances.",
-  openGraph: { title: "Letters from Deyvos | AJ Reid", description: "Dispatches about the books, the world behind them, and where AJ will be next.", url: "/newsletters", images: [{ url: "/og.png", width: 1734, height: 907, alt: "Shadow of the Beast — A Novel of Deyvos" }] },
-  twitter: { card: "summary_large_image", title: "Letters from Deyvos | AJ Reid", description: "Dispatches about the books, the world behind them, and where AJ will be next.", images: ["/og.png"] },
+  title: "Letters from Deyvos | AJ Griever",
+  description: "Future newsletters from AJ Griever about Shadow of the Beast, the world of Deyvos, and appearances.",
+  openGraph: { title: "Letters from Deyvos | AJ Griever", description: "Dispatches about the books, the world behind them, and where AJ will be next.", url: "/newsletters", images: [{ url: "/og.png", width: 1734, height: 907, alt: "Shadow of the Beast — A Novel of Deyvos" }] },
+  twitter: { card: "summary_large_image", title: "Letters from Deyvos | AJ Griever", description: "Dispatches about the books, the world behind them, and where AJ will be next.", images: ["/og.png"] },
 };
 
 const Arrow = () => <span aria-hidden="true">↗</span>;
@@ -33,7 +33,7 @@ export default function NewslettersPage() {
 
       <section className="newsletter-cta"><div><p className="eyebrow">Receive the next dispatch</p><h2>Be there when<br />the first letter arrives.</h2><p>Occasional letters only. No noise. No ravens sold to third parties.</p><div className="letter-actions"><a className="button primary" href="https://forms.gle/EzBSfKiXstHPeXsb9" target="_blank" rel="noreferrer">Join Deyvos Letters <Arrow /></a><Link className="archive-link" href="/">Return home</Link></div></div></section>
 
-      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Reid</span></div></footer>
+      <footer><Link className="wordmark" href="/" aria-label="Books of Deyvos home"><img src="/DeyvosLogo.png" alt="" aria-hidden="true" width="1083" height="1058" /><span>BOOKS OF DEYVOS</span></Link><p>Dark fantasy. Strange magic. Complicated people.</p><div><Link href="/stories">Stories</Link><Link href="/privacy">Privacy</Link><a href="mailto:deyvosbooks@gmail.com">Contact</a><span>© {new Date().getFullYear()} AJ Griever</span></div></footer>
     </main>
   );
 }
