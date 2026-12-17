@@ -72,7 +72,17 @@ export default function Home() {
           <img className="author-photo" src="/modelshotaj.jpeg" alt="Portrait of author AJ Griever" width="960" height="637" />
           <img className="author-seal" src="/DeyvosLogo.png" alt="Books of Deyvos" width="1083" height="1058" />
         </div>
-        <div className="author-copy reveal"><p className="eyebrow">About the author</p><h2>AJ Griever</h2><p className="lead">AJ Griever writes dark fantasy about strange magic and complicated people who have no business being heroes.</p><p>Based in North Carolina with her husband, cat, and dog, AJ is a lifelong fantasy reader, hobbyist musician, decent costume and prop maker, and occasional LARPer. <em>Shadow of the Beast</em> is the first Deyvos novel, published in two volumes.</p></div>
+        <div className="author-copy reveal">
+          <p className="eyebrow">About the author</p>
+          <h2>AJ Griever</h2>
+          <p className="lead">AJ Griever writes dark fantasy about strange magic and complicated people who have no business being heroes.</p>
+          <p>Based in North Carolina with her husband, cat, and dog, AJ is a lifelong fantasy reader, hobbyist musician, decent costume and prop maker, and occasional LARPer. <em>Shadow of the Beast</em> is the first Deyvos novel, published in two volumes.</p>
+          <ul className="author-socials" aria-label="AJ Griever on social media">
+            <li><a href="https://www.facebook.com/AJGriever">Facebook</a></li>
+            <li><a href="https://www.instagram.com/ajgriever_author/">Instagram</a></li>
+            <li><a href="https://x.com/AJGriever">X</a></li>
+          </ul>
+        </div>
       </section>
 
       <section className="letters section" id="letters">

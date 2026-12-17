@@ -32,6 +32,9 @@ test("server-renders the Deyvos homepage", async () => {
   assert.match(html, />Shadow of<br\/>the Beast</i);
   assert.match(html, /<h2>AJ Griever<\/h2>/);
   assert.match(html, /AJ Griever writes dark fantasy/);
+  assert.ok(html.includes('href="https://www.facebook.com/AJGriever">Facebook</a>'));
+  assert.ok(html.includes('href="https://www.instagram.com/ajgriever_author/">Instagram</a>'));
+  assert.ok(html.includes('href="https://x.com/AJGriever">X</a>'));
   assert.match(html, /href="\/books">Books<\/a>/i);
   assert.match(html, /Join Deyvos Letters/i);
   assert.doesNotMatch(html, /Building your site|codex-preview/i);
