@@ -66,3 +66,39 @@ for (const [slug, volume, image] of [
     assert.match(html, new RegExp(image.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"));
   });
 }
+
+for (const [oldPath, destination, expectedContent] of [
+  ["/author-2/", "/#author", /id="author"/],
+  ["/events/", "/#news", /id="news"/],
+  ["/freebies/", "/stories", /<title>Free Stories \| AJ Reid<\/title>/],
+  ["/category/freebies/", "/stories", /<title>Free Stories \| AJ Reid<\/title>/],
+  [
+    "/2023/10/02/the-eternal-goodbye/",
+    "/stories/the-eternal-goodbye",
+    /<title>The Eternal Goodbye \| AJ Reid<\/title>/,
+  ],
+  [
+    "/2023/10/11/the-wish-that-killed-us/",
+    "/stories/the-wish-that-killed-us",
+    /<title>The Wish that Killed Us \| AJ Reid<\/title>/,
+  ],
+]) {
+  test(`redirects ${oldPath} to ${destination}`, async () => {
+    const origin = "http://localhost";
+    const oldPathWithoutSlash = oldPath.slice(0, -1);
+    let response = await render(oldPath);
+    assert.equal(response.status, 308);
+    let location = new URL(response.headers.get("location"), origin);
+
+    if (location.href === origin + oldPathWithoutSlash) {
+      response = await render(oldPathWithoutSlash);
+      assert.equal(response.status, 308);
+      location = new URL(response.headers.get("location"), origin);
+    }
+
+    assert.equal(location.href, origin + destination);
+    const page = await render(location.pathname);
+    assert.equal(page.status, 200);
+    assert.match(await page.text(), expectedContent);
+  });
+}
