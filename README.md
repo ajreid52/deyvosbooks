@@ -16,7 +16,16 @@ npm run dev
 npm run build
 ```
 
-This starter does not use `wrangler.jsonc`.
+## Cloudflare test deployment
+
+Run `npm run build:static` to generate the site's HTML and browser assets in
+`dist/client/`. The build writes Cloudflare's `_redirects` file from
+`wordpress-redirects.json`, which also supplies the redirects used by the
+server-rendered build.
+
+Run `npm run deploy:static` with Wrangler signed in to deploy to the existing
+`deyvosbooks-cpu-test` Worker. The configuration serves static files and uses
+`404.html` for missing pages.
 
 ## Included Shape
 
